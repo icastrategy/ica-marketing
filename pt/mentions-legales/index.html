@@ -27,6 +27,26 @@
 <link rel="stylesheet" href="../../assets/v2.css?v=202611071703">
 <link rel="stylesheet" href="../../assets/v1-scope.css?v=202611071703">
 <link rel="stylesheet" href="../../assets/final.css?v=202611071703">
+<style id="apercu">
+header.hd{border-bottom:1px solid #E3D8C4;box-shadow:none}
+.band-top .cat-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:0!important;padding-bottom:1.5rem!important}
+.apercu-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px rgba(74,26,31,.12)}
+.apercu-down{display:inline-flex;align-items:center;gap:.45em;margin-top:1.6rem;font-weight:600;font-size:.95rem;color:#4A1A1F;text-decoration:none;border-bottom:1.5px solid #E8458B;padding-bottom:2px}
+.apercu-down span{display:inline-block;animation:apd 1.6s ease-in-out infinite}
+@keyframes apd{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media (max-width:820px){.band-top .cat-intro{grid-template-columns:1fr}}
+.band-top .cat-intro{grid-template-columns:1fr}.band-top .cat-desc{max-width:640px}
+
+.nav-svc-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;font-family:'Montserrat',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.3rem 0;color:var(--fuchsia-fonce);white-space:nowrap}
+.nav-svc-btn:focus-visible{outline:2px solid var(--fuchsia);outline-offset:4px;border-radius:4px}
+.nav-svc .dd-chev{transition:transform .25s}
+.nav-svc:hover .nav-dd-menu,.nav-svc:focus-within .nav-dd-menu{opacity:0;visibility:hidden;transform:translateY(-6px)}
+.nav-svc:hover .dd-chev,.nav-svc:focus-within .dd-chev{transform:none}
+.nav-svc.open .nav-dd-menu{opacity:1;visibility:visible;transform:none}
+.nav-svc.open .dd-chev{transform:rotate(180deg)}
+.nav-svc .nav-dd-menu{min-width:250px}
+.nav a,.nav-svc-btn{white-space:nowrap}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -49,7 +69,7 @@
 <header class="hd">
   <div class="wrap hd-in">
     <a class="logo" href="../../pt/">ICA <span>Strategy</span></a>
-    <nav class="nav" aria-label="Menu principal"><a href="../../pt/branding/">Branding</a><a href="../../pt/redaction/">Redação</a><a href="../../pt/mailing/">Mailing</a><a href="../../pt/design/">Design</a><a href="../../pt/campagnes/">Campanhas</a><a href="../../pt/reseaux-sociaux/">Redes</a><a href="../../pt/a-propos/">Sobre mim</a><a href="../../pt/faq/">FAQ</a></nav>
+    <nav class="nav" aria-label="Menu principal"><div class="nav-dd nav-svc"><button type="button" class="nav-svc-btn" aria-expanded="false" aria-haspopup="true">Serviços<svg class="dd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-dd-menu"><a href="../../pt/branding/">Branding &amp; identidade</a><a href="../../pt/redaction/">Redação &amp; copywriting</a><a href="../../pt/mailing/">Mailing &amp; newsletters</a><a href="../../pt/design/">Design &amp; criação visual</a><a href="../../pt/campagnes/">Gestão de campanhas</a><a href="../../pt/reseaux-sociaux/">Redes sociais</a><a href="../../pt/site-web-referencement/" class="nav-new">Site &amp; SEO</a></div></div><a href="../../pt/a-propos/">Sobre mim</a><a href="../../pt/faq/">FAQ</a><a href="../../pt/blog/">Blog</a></nav>
     <div class="lang"><a href="../../mentions-legales/" hreflang="fr" lang="fr">FR</a><a href="../../en/mentions-legales/" hreflang="en" lang="en">EN</a><span>PT</span></div>
     <a class="btn btn-fill hd-cta" href="../../pt/#contact">Contactar-me</a>
     <button class="burger" id="burger" aria-label="Abrir o menu" aria-controls="menu" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"></use></svg></button>
@@ -68,8 +88,9 @@
       <li><a href="../../pt/design/"><small>04</small>Design</a></li>
       <li><a href="../../pt/campagnes/"><small>05</small>Campanhas</a></li>
       <li><a href="../../pt/reseaux-sociaux/"><small>06</small>Redes sociais</a></li>
-      <li><a href="../../pt/a-propos/"><small>07</small>Sobre mim</a></li>
-      <li><a href="../../pt/faq/"><small>08</small>FAQ</a></li>
+      <li><a href="../../pt/site-web-referencement/"><small>07</small>Site &amp; SEO</a></li>
+      <li><a href="../../pt/a-propos/"><small>08</small>Sobre mim</a></li>
+      <li><a href="../../pt/faq/"><small>09</small>FAQ</a></li>
   </ul>
   <div class="menu-foot">
     <a class="btn btn-light" href="../../pt/#contact">Contactar-me<svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -92,7 +113,7 @@
   <div class="ft-panel"><div class="wrap">
     <div class="ft-cols">
       <div><p class="ft-claim">Construo a sua marca <em>e dou-a a conhecer.</em></p></div>
-      <div><h2 class="ft-h">Serviços</h2><ul><li><a href="../../pt/branding/">Branding</a></li><li><a href="../../pt/redaction/">Redação</a></li><li><a href="../../pt/mailing/">Mailing</a></li><li><a href="../../pt/design/">Design</a></li><li><a href="../../pt/campagnes/">Campanhas</a></li><li><a href="../../pt/reseaux-sociaux/">Redes sociais</a></li></ul></div>
+      <div><h2 class="ft-h">Serviços</h2><ul><li><a href="../../pt/branding/">Branding</a></li><li><a href="../../pt/redaction/">Redação</a></li><li><a href="../../pt/mailing/">Mailing</a></li><li><a href="../../pt/design/">Design</a></li><li><a href="../../pt/campagnes/">Campanhas</a></li><li><a href="../../pt/reseaux-sociaux/">Redes sociais</a></li><li><a href="../../pt/site-web-referencement/">Site</a></li></ul></div>
       <div><h2 class="ft-h">O estúdio</h2><ul>
         <li><a href="../../pt/a-propos/">Sobre mim</a></li>
         <li><a href="../../pt/faq/">FAQ</a></li><li><a href="../../pt/mentions-legales/">Aviso legal</a></li><li><a href="../../pt/confidentialite/">Privacidade</a></li></ul></div>
@@ -126,4 +147,8 @@
 <script src="../../assets/final.js?v=202611071703"></script>
 
 
+<script>(function(){var d=document.querySelector('.nav-svc'),b=d.querySelector('.nav-svc-btn');
+b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(e){if(!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});})();</script>
 </body></html>
