@@ -30,6 +30,26 @@
 <link rel="stylesheet" href="../../assets/v2.css?v=202611071703">
 <link rel="stylesheet" href="../../assets/v1-scope.css?v=202611071703">
 <link rel="stylesheet" href="../../assets/final.css?v=202611071703">
+<style id="apercu">
+header.hd{border-bottom:1px solid #E3D8C4;box-shadow:none}
+.band-top .cat-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:0!important;padding-bottom:1.5rem!important}
+.apercu-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px rgba(74,26,31,.12)}
+.apercu-down{display:inline-flex;align-items:center;gap:.45em;margin-top:1.6rem;font-weight:600;font-size:.95rem;color:#4A1A1F;text-decoration:none;border-bottom:1.5px solid #E8458B;padding-bottom:2px}
+.apercu-down span{display:inline-block;animation:apd 1.6s ease-in-out infinite}
+@keyframes apd{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media (max-width:820px){.band-top .cat-intro{grid-template-columns:1fr}}
+.band-top .cat-intro{grid-template-columns:1fr}.band-top .cat-desc{max-width:640px}
+
+.nav-svc-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;font-family:'Montserrat',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.3rem 0;color:var(--fuchsia-fonce);white-space:nowrap}
+.nav-svc-btn:focus-visible{outline:2px solid var(--fuchsia);outline-offset:4px;border-radius:4px}
+.nav-svc .dd-chev{transition:transform .25s}
+.nav-svc:hover .nav-dd-menu,.nav-svc:focus-within .nav-dd-menu{opacity:0;visibility:hidden;transform:translateY(-6px)}
+.nav-svc:hover .dd-chev,.nav-svc:focus-within .dd-chev{transform:none}
+.nav-svc.open .nav-dd-menu{opacity:1;visibility:visible;transform:none}
+.nav-svc.open .dd-chev{transform:rotate(180deg)}
+.nav-svc .nav-dd-menu{min-width:250px}
+.nav a,.nav-svc-btn{white-space:nowrap}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -52,7 +72,7 @@
 <header class="hd">
   <div class="wrap hd-in">
     <a class="logo" href="../../en/">ICA <span>Strategy</span></a>
-    <nav class="nav" aria-label="Main menu"><a href="../../en/branding/">Branding</a><a href="../../en/redaction/" aria-current="page">Copywriting</a><a href="../../en/mailing/">Mailing</a><a href="../../en/design/">Design</a><a href="../../en/campagnes/">Campaigns</a><a href="../../en/reseaux-sociaux/">Social</a><a href="../../en/a-propos/">About</a><a href="../../en/faq/">FAQ</a></nav>
+    <nav class="nav" aria-label="Main menu"><div class="nav-dd nav-svc nav-on"><button type="button" class="nav-svc-btn" aria-expanded="false" aria-haspopup="true">Services<svg class="dd-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-dd-menu"><a href="../../en/branding/">Branding &amp; identity</a><a href="../../en/redaction/" aria-current="page">Copywriting</a><a href="../../en/mailing/">Mailing &amp; newsletters</a><a href="../../en/design/">Design &amp; visual creation</a><a href="../../en/campagnes/">Campaign management</a><a href="../../en/reseaux-sociaux/">Social media</a><a href="../../en/site-web-referencement/" class="nav-new">Website &amp; SEO</a></div></div><a href="../../en/a-propos/">About</a><a href="../../en/faq/">FAQ</a><a href="../../en/blog/">Blog</a></nav>
     <div class="lang"><a href="../../redaction/" hreflang="fr" lang="fr">FR</a><span>EN</span><a href="../../pt/redaction/" hreflang="pt" lang="pt">PT</a></div>
     <a class="btn btn-fill hd-cta" href="../../en/#contact">Contact me</a>
     <button class="burger" id="burger" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
@@ -71,8 +91,9 @@
       <li><a href="../../en/design/"><small>04</small>Design</a></li>
       <li><a href="../../en/campagnes/"><small>05</small>Campaigns</a></li>
       <li><a href="../../en/reseaux-sociaux/"><small>06</small>Social media</a></li>
-      <li><a href="../../en/a-propos/"><small>07</small>About</a></li>
-      <li><a href="../../en/faq/"><small>08</small>FAQ</a></li>
+      <li><a href="../../en/site-web-referencement/"><small>07</small>Website &amp; SEO</a></li>
+      <li><a href="../../en/a-propos/"><small>08</small>About</a></li>
+      <li><a href="../../en/faq/"><small>09</small>FAQ</a></li>
   </ul>
   <div class="menu-foot">
     <a class="btn btn-light" href="../../en/#contact">Contact me<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -80,15 +101,16 @@
   </div>
 </div>
 <main id="main">
-<div class="svc-page"><div class="band band-top " style="background:#EEF0E0"><div class="v1"><section class="cat-intro">
+<div class="svc-page"><div class="band band-top " style="background:#F8F5EE"><div class="v1"><section class="cat-intro">
   <div>
     <div class="cat-num-label">Service 02</div>
     <h1 class="cat-title"><span class="pk">Copywriting</span> &amp;<br>Content Writing</h1>
     <p class="cat-desc">Words that don't just fill space: they convince, build loyalty, and sell. I write content that truly speaks to your audience: SEO articles that position you, copywriting that hooks from the first line, and business documents that make people want to work with you.</p>
     <div class="cat-tags"><span class="cat-tag">SEO Articles</span><span class="cat-tag">Copywriting</span><span class="cat-tag">Business Documents</span></div>
+    <a class="apercu-down" href="#projets">See my projects <span>↓</span></a>
   </div>
 </section></div></div>
-<div class="band band-panel band-projets band-v1proj" style="background:#EEF0E0"><div class="panel" style="background:#E3E7C9"><div class="v1"><section class="projects-section">
+<div class="band band-panel band-projets band-v1proj" style="background:#F8F5EE"><div class="panel" style="background:#E3E7C9"><div class="v1"><section class="projects-section" id="projets">
   <div class="projects-nb"></div>
   <div class="projects-inner">
     <div class="section-eye">Portfolio</div>
@@ -134,8 +156,8 @@
     </div>
   </div>
 </section></div></div></div>
-<div class="band band-panel band-next" style="background:#EEF0E0"><div class="panel" style="background:#5A6130"><div class="v1"><div class="next-link"><a href="../../en/mailing/">Your copy is ready? I can also turn it into newsletters. →</a></div></div></div></div>
-<div class="band band-panel band-cta-dark" style="background:#EEF0E0"><div class="panel" style="background:#3B1418"><div class="v1"><section class="cta-end">
+<div class="band band-panel band-next" style="background:#F8F5EE"><div class="panel" style="background:#5A6130"><div class="v1"><div class="next-link"><a href="../../en/mailing/">Your copy is ready? I can also turn it into newsletters. →</a></div></div></div></div>
+<div class="band band-panel band-cta-dark" style="background:#F8F5EE"><div class="panel" style="background:#3B1418"><div class="v1"><section class="cta-end">
   <h2 class="cta-end-title">Got a project in mind? <span>Let's talk.</span></h2>
   <p class="cta-end-text">Every project is unique: a free, personalized quote, sent within 24 hours.</p>
   <div class="cta-end-actions">
@@ -144,11 +166,11 @@
   </div>
 </section></div></div></div>
 </div></main>
-<footer class="ft ft-outer" style="background:#EEF0E0">
+<footer class="ft ft-outer" style="background:#F8F5EE">
   <div class="ft-panel"><div class="wrap">
     <div class="ft-cols">
       <div><p class="ft-claim">I build your brand <em>and get it known.</em></p></div>
-      <div><h2 class="ft-h">Services</h2><ul><li><a href="../../en/branding/">Branding</a></li><li><a href="../../en/redaction/">Copywriting</a></li><li><a href="../../en/mailing/">Mailing</a></li><li><a href="../../en/design/">Design</a></li><li><a href="../../en/campagnes/">Campaigns</a></li><li><a href="../../en/reseaux-sociaux/">Social media</a></li></ul></div>
+      <div><h2 class="ft-h">Services</h2><ul><li><a href="../../en/branding/">Branding</a></li><li><a href="../../en/redaction/">Copywriting</a></li><li><a href="../../en/mailing/">Mailing</a></li><li><a href="../../en/design/">Design</a></li><li><a href="../../en/campagnes/">Campaigns</a></li><li><a href="../../en/reseaux-sociaux/">Social media</a></li><li><a href="../../en/site-web-referencement/">Website</a></li></ul></div>
       <div><h2 class="ft-h">Studio</h2><ul>
         <li><a href="../../en/a-propos/">About</a></li>
         <li><a href="../../en/faq/">FAQ</a></li><li><a href="../../en/mentions-legales/">Legal notice</a></li><li><a href="../../en/confidentialite/">Privacy</a></li></ul></div>
@@ -180,5 +202,9 @@
 <script src="../../assets/v2.js?v=202611071703"></script>
 <script src="../../assets/a-propos.js?v=202611071703"></script>
 <script src="../../assets/final.js?v=202611071703"></script>
+<script>(function(){var d=document.querySelector('.nav-svc'),b=d.querySelector('.nav-svc-btn');
+b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(e){if(!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});})();</script>
 </body>
 </html>
