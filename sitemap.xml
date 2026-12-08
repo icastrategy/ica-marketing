@@ -199,6 +199,24 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://icastrategy.fr/pt/reseaux-sociaux/"/>
   </url>
   <url>
+    <loc>https://icastrategy.fr/site-web-referencement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://icastrategy.fr/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://icastrategy.fr/en/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://icastrategy.fr/pt/site-web-referencement/"/>
+  </url>
+  <url>
+    <loc>https://icastrategy.fr/en/site-web-referencement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://icastrategy.fr/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://icastrategy.fr/en/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://icastrategy.fr/pt/site-web-referencement/"/>
+  </url>
+  <url>
+    <loc>https://icastrategy.fr/pt/site-web-referencement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://icastrategy.fr/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://icastrategy.fr/en/site-web-referencement/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://icastrategy.fr/pt/site-web-referencement/"/>
+  </url>
+  <url>
     <loc>https://icastrategy.fr/blog/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
