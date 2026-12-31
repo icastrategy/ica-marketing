@@ -1,0 +1,13 @@
+{
+  "name": "ICA Strategy",
+  "short_name": "ICA Strategy",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#F8F5EE",
+  "background_color": "#F8F5EE"
+}
